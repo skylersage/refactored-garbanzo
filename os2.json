@@ -1,0 +1,502 @@
+[
+  {
+    "question": "The ____ displays the name of every computer user on the computer.",
+    "options": ["Wish list screen", "Command screen", "Welcome screen", "none of the above"],
+    "answer": "Welcome screen"
+  },
+  {
+    "question": "The ____ contains commands associated with the My computer window.",
+    "options": ["Standards menu", "Start menu", "System menu", "None of the above"],
+    "answer": "System menu"
+  },
+  {
+    "question": "Press the ____ button to have the window fill the entire screen.",
+    "options": ["Close", "Maximize", "Minimize", "None of the above"],
+    "answer": "Maximize"
+  },
+  {
+    "question": "The ____ is the drive containing the files to be copied.",
+    "options": ["Source drive", "Destination drive", "USB drive", "None of the above"],
+    "answer": "Source drive"
+  },
+  {
+    "question": "A ____ allows you to write on screen with a digital pen and convert that writing into characters that the PC can process.",
+    "options": ["Monitor RS", "Tablet PC", "Database manager", "Media center"],
+    "answer": "Tablet PC"
+  },
+  {
+    "question": "A ____ is a pointing device.",
+    "options": ["Monitor", "Mouse", "Keyboard", "None of the above"],
+    "answer": "Mouse"
+  },
+  {
+    "question": "What is the function of folder?",
+    "options": ["Save files", "Delete files", "Move files", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which command is not an internal command?",
+    "options": ["DIR", "EDIT", "CD", "CLS"],
+    "answer": "EDIT"
+  },
+  {
+    "question": "Which of the following is drop down list?",
+    "options": ["List", "Combo box", "Text", "None"],
+    "answer": "Combo box"
+  },
+  {
+    "question": "In which operating system can you give smallest file name?",
+    "options": ["PS/2", "Dos", "Windows", "Windows NT"],
+    "answer": "Dos"
+  },
+  {
+    "question": "What is the function of radio button?",
+    "options": ["To select multiple option", "To select single option", "To select all option", "All of the above"],
+    "answer": "To select single option"
+  },
+  {
+    "question": "Which command does not exist in DOS?",
+    "options": ["Sum", "Cls", "Cd", "Dir"],
+    "answer": "Sum"
+  },
+  {
+    "question": "Which command is used to copy file myfile.doc from floppy disk to hard disk?",
+    "options": ["Copy a:\\myfile.doc c:", "Copy c:\\myfile.doc a:", "Copy a:\\ c:\\myfile", "None of the above"],
+    "answer": "Copy a:\\myfile.doc c:"
+  },
+  {
+    "question": "Which is not a system tool?",
+    "options": ["Folder", "Backup", "Scandisk", "Format"],
+    "answer": "Folder"
+  },
+  {
+    "question": "Which is not concerned with control panel?",
+    "options": ["Printer", "Run application", "Font", "Keyboard"],
+    "answer": "Run application"
+  },
+  {
+    "question": "Desktop",
+    "options": ["Provides workspace", "Is a screen saver", "Display program", "Working with my doc"],
+    "answer": "Provides workspace"
+  },
+  {
+    "question": "Font folder is located on:",
+    "options": ["Program folder", "MS Word file", "Window folder", "Desktop folder"],
+    "answer": "Window folder"
+  },
+  {
+    "question": "What do you mean by dialog box?",
+    "options": ["Interactive message box", "Group of options", "Set of controls", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which one is not operating system?",
+    "options": ["P11", "OS/2", "Windows", "Unix"],
+    "answer": "P11"
+  },
+  {
+    "question": "To display the content of the disk we use:",
+    "options": ["Format", "Dir", "Copy", "WinZip"],
+    "answer": "Dir"
+  },
+  {
+    "question": "Which of the following is not a multitasking operating system?",
+    "options": ["Windows", "Linux", "Win NT", "DOS"],
+    "answer": "DOS"
+  },
+  {
+    "question": "To display system boot menu which of the following command you must press?",
+    "options": ["F4", "F7", "F8", "F5"],
+    "answer": "F8"
+  },
+  {
+    "question": "Driver is:",
+    "options": ["Hardware controller", "Hardware and gain controller", "Data controller", "All of the above"],
+    "answer": "Hardware controller"
+  },
+  {
+    "question": "Taskbar is used for:",
+    "options": ["Navigation program", "Switching between programs", "To start program", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "To make directory:",
+    "options": ["MKD", "MKDIR", "CD", "All of the above"],
+    "answer": "MKDIR"
+  },
+  {
+    "question": "BIOS is used in",
+    "options": ["Operating system", "Compiler", "Interpreter", "Application software"],
+    "answer": "Operating system"
+  },
+  {
+    "question": "The function of Dir/w is:",
+    "options": ["Shows all details of file", "Show only file and directory name", "Shows only directory", "All of the above"],
+    "answer": "Show only file and directory name"
+  },
+  {
+    "question": "Tree structure display the....",
+    "options": ["File only", "Directory only", "Directory and file name", "None of the above"],
+    "answer": "Directory and file name"
+  },
+  {
+    "question": "Batch file is used to........",
+    "options": ["Run program", "Show the contents", "Record command", "All of the above"],
+    "answer": "Record command"
+  },
+  {
+    "question": "When you open my computer on desktop you see the information of...",
+    "options": ["Hard disk", "CD", "Removable disk", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "When you delete the file, where recently store in?",
+    "options": ["Brief case", "Recycle bin", "CD", "Desktop"],
+    "answer": "Recycle bin"
+  },
+  {
+    "question": "Where will store data first time when you copy?",
+    "options": ["Clip board", "Clip book", "Hard disk", "CD"],
+    "answer": "Clip board"
+  },
+  {
+    "question": "How can you optimize performance of your computer?",
+    "options": ["Delete unused files", "Defrag disk", "Scan for virus", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "To save your computer from virus you will do...",
+    "options": ["Install antivirus software and run it", "Make physical safe for the removable disk", "Scan the removable disk before using it", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "From where you can protect your computer?",
+    "options": ["Virus", "Time bomb", "Worm", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "A utility that can be used to minimize the number of fragmented files and enhanced the speed",
+    "options": ["Drive space", "Defragment", "Scan disk", "All of the above"],
+    "answer": "Defragment"
+  },
+  {
+    "question": "Which file is transfer when computer is start up?",
+    "options": ["Document", "Program files", "Operating system", "System files"],
+    "answer": "System files"
+  },
+  {
+    "question": "Format a:/s will do....",
+    "options": ["Formats with create system file", "Formats with verification", "Formats with surface scan", "None of the above"],
+    "answer": "Formats with create system file"
+  },
+  {
+    "question": "Copy con ram.txt is",
+    "options": ["Copy the enter data", "Delete the data", "Controlling the enter data", "All of the above"],
+    "answer": "Copy the enter data"
+  },
+  {
+    "question": "Internal commands are",
+    "options": ["Incorporate the command.com", "Incorporate the command directory", "Have external file", "All of the above"],
+    "answer": "Incorporate the command.com"
+  },
+  {
+    "question": "RD commands are used for....",
+    "options": ["Removes an empty directory", "Removes non empty directory", "Removes directory includes files", "None of the above"],
+    "answer": "Removes an empty directory"
+  },
+  {
+    "question": "To install the new font....",
+    "options": ["Start -> setting -> control panel -> font", "Start -> setting -> control panel -> font -> install new font", "Star -> control panel -> font -> install new font", "Start -> setting -> font"],
+    "answer": "Start -> setting -> control panel -> font -> install new font"
+  },
+  {
+    "question": "In windows, start button is used for.....",
+    "options": ["Run application", "Device setting", "Turn off the system", "All of the above'"],
+    "answer": "All of the above'"
+  },
+  {
+    "question": "Booting means what?",
+    "options": ["Restarting computer", "Installing program", "Removing errors", "Switch off"],
+    "answer": "Restarting computer"
+  },
+  {
+    "question": "Where you can define permanent path in DOS?",
+    "options": ["IO.SYS", "Config.sys", "Autoexec.bat", "Command.com"],
+    "answer": "Autoexec.bat"
+  },
+  {
+    "question": "Which is not a valid system file?",
+    "options": ["Fat 16", "Fat 32", "NTFS", "FXz"],
+    "answer": "FXz"
+  },
+  {
+    "question": "Which is automatically executable batch file?",
+    "options": ["Autorun.bat", "Automatic.bat", "Autoexec.bat", "Auto.bat"],
+    "answer": "Autoexec.bat"
+  },
+  {
+    "question": "? indicates in file searching ...",
+    "options": ["A single character", "A group of character", "Questions", "None of the above"],
+    "answer": "A single character"
+  },
+  {
+    "question": "To display hidden files?",
+    "options": ["Dir/hidden", "Attrib/ah", "Dir/ah", "None of the above"],
+    "answer": "Dir/ah"
+  },
+  {
+    "question": "To change the volume label:",
+    "options": ["Vol", "Label", "Scandisk", "None"],
+    "answer": "Label"
+  },
+  {
+    "question": "Essential files of ms dos are...",
+    "options": ["Command.com", "IO.SYS", "MSDOS.SYS", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which command is used to see the version of operating system?",
+    "options": ["Vol", "Version", "Ver", "None of the above"],
+    "answer": "Ver"
+  },
+  {
+    "question": "Which of the following command is used to set the path?",
+    "options": ["Path.sys", "Config.sys", "IO.SYS", "Autoexec.bat"],
+    "answer": "Config.sys"
+  },
+  {
+    "question": "Which is an internal command?",
+    "options": ["Label", "Verify", "Chkdsk", "All of the above"],
+    "answer": "Verify"
+  },
+  {
+    "question": "Which command is used to list out deleted files in DOS?",
+    "options": ["List", "Undelete/list", "Recover", "None of the above"],
+    "answer": "Undelete/list"
+  },
+  {
+    "question": "Which commands allow you to create a directory on root?",
+    "options": ["MD", "Deltree", "Format", "All of the above"],
+    "answer": "Format"
+  },
+  {
+    "question": "Fonts install from .....",
+    "options": ["Add from control panel", "Font setup file", "Font.exe file", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which one is not a system tool?",
+    "options": ["Backup", "Disk defragment", "Virus scanning", "All of the above"],
+    "answer": "Virus scanning"
+  },
+  {
+    "question": "Recently deleted files restore from:",
+    "options": ["Recycle bin", "Desktop", "Taskbar", "My computer"],
+    "answer": "Recycle bin"
+  },
+  {
+    "question": "Which of the following is not a part of the control panel?",
+    "options": ["Data and time", "My documents", "Add or remove program", "Display"],
+    "answer": "My documents"
+  },
+  {
+    "question": "Unicode standard is:",
+    "options": ["Keyboard layout", "Software", "Font", "Character encoding system"],
+    "answer": "Character encoding system"
+  },
+  {
+    "question": "What is FAT stands for?",
+    "options": ["File attributes type", "File allocation table", "Format all tabs setting", "File for all types"],
+    "answer": "File allocation table"
+  },
+  {
+    "question": "To duplicate the entire disk, which command will you use?",
+    "options": ["Copy", "Move", "Diskcopy", "All of the above"],
+    "answer": "Diskcopy"
+  },
+  {
+    "question": "Which command is not an internal command in DOS?",
+    "options": ["Dir", "Edit", "Cd", "Cls"],
+    "answer": "Edit"
+  },
+  {
+    "question": "What is the easiest method to MS DOS in windows environment?",
+    "options": ["My computer", "Go to DOS from start menu", "Click on icon of desktop", "Type COMMAND in run dialog box"],
+    "answer": "Type COMMAND in run dialog box"
+  },
+  {
+    "question": "To clear the content of recent opening file from document folder",
+    "options": ["Start -> setting -> choose taskbar and star menu", "Start -> program and choose clear contents", "Both of the above", "None of the above"],
+    "answer": "Start -> setting -> choose taskbar and star menu"
+  },
+  {
+    "question": "Where you can find the font?",
+    "options": ["C:\\font", "C:\\windows\\font", "C:\\control panel\\font", "All of the above"],
+    "answer": "C:\\windows\\font"
+  },
+  {
+    "question": "We can restore the deleted files and folder from......",
+    "options": ["Recycle bin", "My document", "Control panel", "All of the above"],
+    "answer": "Recycle bin"
+  },
+  {
+    "question": "When we double click on My Computer?",
+    "options": ["Show the content of your saved file", "Show the list of your computer drive", "List of deleted files and folder", "All of the above"],
+    "answer": "Show the list of your computer drive"
+  },
+  {
+    "question": "Which command is used to copy the contents of one disk to another?",
+    "options": ["Disk copy", "Delete", "Copy con", "Ctrl+Alt"],
+    "answer": "Disk copy"
+  },
+  {
+    "question": "Which of the following is/are external command?",
+    "options": ["Edit", "Label", "Sys", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Underlined word appears on the menu of dialog box known as...",
+    "options": ["Hot spot", "Hot key", "Pane", "Underline word"],
+    "answer": "Hot key"
+  },
+  {
+    "question": "From where do you change mouse setting?",
+    "options": ["Setting -> mouse", "Hardware setting", "Control panel -> system", "No one of the above"],
+    "answer": "Hardware setting"
+  },
+  {
+    "question": "Internet explorer is a...",
+    "options": ["Internet browser", "Provided by windows OS", "Access point for World Wide Web", "All of the above"],
+    "answer": "Internet browser"
+  },
+  {
+    "question": "In Microsoft windows, the graphical pattern on the desktop used as background for windows....",
+    "options": ["Icons", "Wall paper", "Picture", "Background"],
+    "answer": "Wall paper"
+  },
+  {
+    "question": "A character that represents one or more unknown character is...",
+    "options": ["Wildcard character", "All file name", "Extensions", "No one of the above"],
+    "answer": "Wildcard character"
+  },
+  {
+    "question": "To prevent the addition and deletion of files on a disk or tape, we do......",
+    "options": ["Format", "Write protect", "Create back up", "No one of the above"],
+    "answer": "Write protect"
+  },
+  {
+    "question": "In windows, which symbols set is invalid file name?",
+    "options": ["\\ / : * ? < >", "F1:7", "A + \\ /", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which of the following is a program group?",
+    "options": ["Word pad", "Paint brush", "Accessories", "None of the above"],
+    "answer": "Accessories"
+  },
+  {
+    "question": "Which menu bar selection would you access to open file?",
+    "options": ["Option", "Help", "View", "None of the above"],
+    "answer": "None of the above"
+  },
+  {
+    "question": "The My Computer windows include icons that represent the.........installed on your computer",
+    "options": ["Disk drive", "Memory", "CPU", "All of the above"],
+    "answer": "Disk drive"
+  },
+  {
+    "question": "Once text has been cut to the clip board, you can .... That text into another document.",
+    "options": ["Paste", "Copy", "Transfer", "No one of the above"],
+    "answer": "Paste"
+  },
+  {
+    "question": "A Microsoft window is...a (n)...",
+    "options": ["Operating system", "Graphic program", "Word processing", "Database program"],
+    "answer": "Operating system"
+  },
+  {
+    "question": "Which components appear in the initial windows start up display?",
+    "options": ["Dialog box", "Task bar", "Start menu", "All of the above"],
+    "answer": "Task bar"
+  },
+  {
+    "question": "To properly exit windows....",
+    "options": ["Click the stop button on the desktop", "Click the exit button on the desktop", "Select the shut down from the start menu", "No one of the above"],
+    "answer": "Select the shut down from the start menu"
+  },
+  {
+    "question": "Small pictures appear on the desktop",
+    "options": ["Windows", "Icon", "Button", "No one the above"],
+    "answer": "Icon"
+  },
+  {
+    "question": "Which windows features can be accessed from the start menu?",
+    "options": ["Help", "Windows explorer", "Microsoft network", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which command is used to copy system files?",
+    "options": ["Sys", "Command", "MD", "Move"],
+    "answer": "Sys"
+  },
+  {
+    "question": "Which is not an external command?",
+    "options": ["Edit", "Xcopy", "Sys", "No one of the above"],
+    "answer": "No one of the above"
+  },
+  {
+    "question": "Directory is similar to......",
+    "options": ["File", "Folder", "Item", "No one of the above"],
+    "answer": "Folder"
+  },
+  {
+    "question": "Which command is used to display the contents of the text file of dos?",
+    "options": ["Copy Con", "Copy", "Type", "Dir"],
+    "answer": "Type"
+  },
+  {
+    "question": "In PC, from where you will connect internet?",
+    "options": ["Tools", "Network neighborhood", "Dial up network", "No one of the above"],
+    "answer": "Dial up network"
+  },
+  {
+    "question": "Commonly network of network is called what?",
+    "options": ["MS-Word", "MS-Excel", "Internet", "Ms-access"],
+    "answer": "Internet"
+  },
+  {
+    "question": "............is an intermediate storage for deleted files",
+    "options": ["MY Computer", "My Documents", "Recycle Bin", "No one of the above"],
+    "answer": "Recycle Bin"
+  },
+  {
+    "question": "When you cut or copy the text or picture, it stores temporarily in the....",
+    "options": ["File", "Clip board", "Icon", "All of the above"],
+    "answer": "Clip board"
+  },
+  {
+    "question": "Netscape navigator is a......",
+    "options": ["Browser", "Composer", "Editor", "No one of the above"],
+    "answer": "Browser"
+  },
+  {
+    "question": "To make file in MS-DOS we need...... command",
+    "options": ["Copy", "Copy con", "MD", "Make file"],
+    "answer": "Copy con"
+  },
+  {
+    "question": "To send email.... we use",
+    "options": ["Ms excel", "Outlook express", "HTML", "Netscape composer"],
+    "answer": "Outlook express"
+  },
+  {
+    "question": "Which is not application software?",
+    "options": ["Windows NT", "Page maker", "Winword XP", "Photoshop"],
+    "answer": "Windows NT"
+  },
+  {
+    "question": "MKDIR is similar to....",
+    "options": ["MD", "File", "Folder", "Table"],
+    "answer": "MD"
+  }
+]

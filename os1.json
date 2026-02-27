@@ -1,0 +1,502 @@
+[
+  {
+    "question": "CAD software is most likely to be used by",
+    "options": ["Web designer", "Engineers", "Project manager", "Magazine editor"],
+    "answer": "Engineers"
+  },
+  {
+    "question": "All of the following are task performed by the operating system except",
+    "options": ["Managing hardware on the computer", "Controlling the access that application program has to the CPU", "Performing housekeeping task like file compression and disk defragmentation", "Provides an interface for user to interact with computer"],
+    "answer": "Performing housekeeping task like file compression and disk defragmentation"
+  },
+  {
+    "question": "The category of operating system that you most likely have running on your PDA computer is",
+    "options": ["Real time operating system", "Single user, single task", "Single user, multitask", "Multi user, multitask"],
+    "answer": "Single user, single task"
+  },
+  {
+    "question": "Which of the following is the system tool?",
+    "options": ["Backup", "Disk defragmenter", "Both a and b", "File"],
+    "answer": "Both a and b"
+  },
+  {
+    "question": "Which of the following is an example of a real time operating system?",
+    "options": ["Lynx", "MS DOS", "Windows XP", "Process Control"],
+    "answer": "Process Control"
+  },
+  {
+    "question": "The category of software most appropriate for controlling the design layout of complex document like newsletters and brochure is:",
+    "options": ["Word processing", "Computer-aided design", "Web page authoring", "Desktop publishing"],
+    "answer": "Word processing"
+  },
+  {
+    "question": "A real time operating system is most likely to be used for which of the following task?",
+    "options": ["Controlling access to a shared printer in a network", "Ensuring that system clock works correctly on server", "Managing the access to system files in a laptop computer", "Controlling the fuel injection system of an automobile engine"],
+    "answer": "Controlling the fuel injection system of an automobile engine"
+  },
+  {
+    "question": "The MS DOS operating system is a",
+    "options": ["Graphical user interface; single tasking operating system", "Graphical user interface, multitasking operating system", "Command driven interface, single tasking operating system", "Command driven interface, multitasking operating system"],
+    "answer": "Command driven interface, single tasking operating system"
+  },
+  {
+    "question": "When a peripheral device needs immediate attention from the operating system, it generates a(n):",
+    "options": ["Interrupt", "Spool", "Stack", "Page file"],
+    "answer": "Interrupt"
+  },
+  {
+    "question": "User action such as keystroke or mouse click are referred to as:",
+    "options": ["Interrupt", "Tasks", "Processes", "Event"],
+    "answer": "Event"
+  },
+  {
+    "question": "Virtual memory typically located",
+    "options": ["In RAM", "In CPU", "In a FLASH card", "On the hard drive"],
+    "answer": "On the hard drive"
+  },
+  {
+    "question": "A spooler is a:",
+    "options": ["Location in memory that maintains contents of documents that until the contents are printed", "Queue of print jobs until it prints out", "Program that coordinates the print job that are waiting to print", "Message sent from the printer to the operating system when a print job is completed"],
+    "answer": "Program that coordinates the print job that are waiting to print"
+  },
+  {
+    "question": "The ability of an operating system to control the activities of multiple program at the same time is called:",
+    "options": ["Multitasking", "Multi processing", "Multi-operating", "Multi-paging"],
+    "answer": "Multitasking"
+  },
+  {
+    "question": "BIOS is used in:",
+    "options": ["Operating system", "Compiler", "Interpreter", "Application software"],
+    "answer": "Operating system"
+  },
+  {
+    "question": "Which operating system uses short file name:",
+    "options": ["Windows", "Unix", "DOS", "All of the above"],
+    "answer": "DOS"
+  },
+  {
+    "question": "GUI means",
+    "options": ["Graphic User Interface", "Geographic User Interface", "Graphical User Interface", "Geometric User Interface"],
+    "answer": "Graphical User Interface"
+  },
+  {
+    "question": "Booting means:",
+    "options": ["Restarting computer", "Installing program", "Removing errors", "Switch off"],
+    "answer": "Restarting computer"
+  },
+  {
+    "question": "Which is not a valid file system?",
+    "options": ["FAT16", "FAT32", "NTFS", "FXZ"],
+    "answer": "FXZ"
+  },
+  {
+    "question": "Scandisk analyze and repair damage to which of the following?",
+    "options": ["Physical clusters", "FAT", "Lost clusters", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "DOS makes which of the special batch file name",
+    "options": ["AUTOEXEC.BAT", "AUTOEXE.BAT", "AUTOEXEC.BAT", "AUTOEXEC.BAT"],
+    "answer": "AUTOEXEC.BAT"
+  },
+  {
+    "question": "Operating system is a............",
+    "options": ["System software", "Application software", "Presentation software", "Database software"],
+    "answer": "System software"
+  },
+  {
+    "question": "Where you can define permanent path in DOS?",
+    "options": ["IO.SYS", "Config.sys", "AUTOEXEC.BAT", "COMMAND.COM"],
+    "answer": "AUTOEXEC.BAT"
+  },
+  {
+    "question": "Which one of the following is not a multitasking operating system?",
+    "options": ["DOS", "WINDOWS", "UNIX", "LINUX"],
+    "answer": "DOS"
+  },
+  {
+    "question": "Which is not an executable file?",
+    "options": [".com", ".exe", ".bat", ".txt"],
+    "answer": ".txt"
+  },
+  {
+    "question": "Use of icons and windows are characteristics of............... interface",
+    "options": ["Command driven", "Windows-oriented", "Graphical user", "Menu-driven"],
+    "answer": "Graphical user"
+  },
+  {
+    "question": "The most recent version of MAC OS is based on the.......operating system",
+    "options": ["Windows", "Linux", "Unix", "CMOS"],
+    "answer": "Unix"
+  },
+  {
+    "question": "The ..........operating system was initially created in the early 1970s at AT & T's Bell Labs",
+    "options": ["Linux", "Dos", "Unix", "Gnu"],
+    "answer": "Unix"
+  },
+  {
+    "question": "The essential difference between an operating system like Linux and one like Windows is that",
+    "options": ["Windows can run with an Intel processor, whereas Linux cannot", "Linux is a proprietary, whereas windows is not", "There are multiple versions of Linux, but only one version of windows", "Any program can modify Linux code which is not permitted with windows"],
+    "answer": "Any program can modify Linux code which is not permitted with windows"
+  },
+  {
+    "question": "Which of the following is a correct association between a vendor and an operating system?",
+    "options": ["Red hat : Linux", "Microsoft : Unix", "AT &T : MSDOS", "Novell : Linux"],
+    "answer": "Red hat : Linux"
+  },
+  {
+    "question": "Which of the following is not an advantage of open source operating system over proprietary versions?",
+    "options": ["Free use and distribution", "Availability of technical support", "Availability of source code", "Ability to modify code"],
+    "answer": "Availability of technical support"
+  },
+  {
+    "question": "The BASIC INPUT/ OUTPUT system resides in:",
+    "options": ["RAM", "ROM", "The CPU", "Memory Cache"],
+    "answer": "ROM"
+  },
+  {
+    "question": "The program that is responsible for loading the operating system into RAM is called",
+    "options": ["BIOS", "Bootstrap program", "Device driver", "Supervisor program"],
+    "answer": "BIOS"
+  },
+  {
+    "question": "When you start up the computer, the boot-up stage at which the BIOS versions, manufacturer, and data are displayed on the monitor is called...........",
+    "options": ["Bootstrap", "Power on self test (POST)", "System configuration", "Kernel loading"],
+    "answer": "Power on self test (POST)"
+  },
+  {
+    "question": "Part of the POST process is to ensure that the test of essential peripheral devices coincides with the hardware configuration that are stored in:",
+    "options": ["ROM", "The hard drive", "CMOS", "Cache memory"],
+    "answer": "CMOS"
+  },
+  {
+    "question": "...runs on computer hardware and serves as a platform for other system to run on.",
+    "options": ["Operating system", "Application system", "System software", "All of the above"],
+    "answer": "Operating system"
+  },
+  {
+    "question": ".....is the layer of a computer system between the hardware and the user program.",
+    "options": ["Operating environment", "Operating system", "System environment", "None"],
+    "answer": "Operating system"
+  },
+  {
+    "question": "The primary purpose of an operating system is a...........",
+    "options": ["To make the most efficient use of computer hardware", "To allow people to use the computer", "To keep system programmer employed", "To make computer easier to use"],
+    "answer": "To make the most efficient use of computer hardware"
+  },
+  {
+    "question": "............transforms one interface into other interface",
+    "options": ["Program", "Software", "Data", "None"],
+    "answer": "Software"
+  },
+  {
+    "question": "Multiprogramming systems....",
+    "options": ["Are easier to develop than single programming system", "Execute each job faster", "Execute more jobs in the same time period", "Are used only one large mainframe computer"],
+    "answer": "Execute more jobs in the same time period"
+  },
+  {
+    "question": "...........is the program run on a computer when the computer boots up.",
+    "options": ["System software", "Operating system", "System operations", "None"],
+    "answer": "Operating system"
+  },
+  {
+    "question": "...........interface consists of thing like program counter, register, interrupts and terminal.",
+    "options": ["Hardware", "Software", "Data", "None"],
+    "answer": "Hardware"
+  },
+  {
+    "question": "............ show characteristics with both hardware and software",
+    "options": ["Operating system", "Software", "Data", "None"],
+    "answer": "Operating system"
+  },
+  {
+    "question": ".........is used in operating system to separate mechanism from policy.",
+    "options": ["Single level implementation", "Two level implementation", "Multi level implementation", "None"],
+    "answer": "Two level implementation"
+  },
+  {
+    "question": "The operating system creates........... from the physical computer.",
+    "options": ["Virtual space", "Virtual computer", "Virtual device", "None"],
+    "answer": "Virtual computer"
+  },
+  {
+    "question": "Swapping",
+    "options": ["Works best with many small partitions", "Allows many programs to use memory simultaneously", "Allows each program in turn to use the memory", "Does not work with overlaying"],
+    "answer": "Allows each program in turn to use the memory"
+  },
+  {
+    "question": "... system is built directly on the hardware",
+    "options": ["Environment", "System", "Operating", "None"],
+    "answer": "Operating"
+  },
+  {
+    "question": "Which of the following operating system does not implement the multitasking truly?",
+    "options": ["Windows 98", "Windows NT", "Windows XP", "MS DOS"],
+    "answer": "MS DOS"
+  },
+  {
+    "question": "When a computer is first turned on or restarted, a special type of absolute loader called......",
+    "options": ["Compile and go loader", "Boot loader", "Bootstrap loader", "Relating loader"],
+    "answer": "Bootstrap loader"
+  },
+  {
+    "question": "Poor response time is usually cause by...",
+    "options": ["Process busy", "High I/O rates", "High paging rate", "Any of the above"],
+    "answer": "Any of the above"
+  },
+  {
+    "question": "The operating system manages",
+    "options": ["Memory", "Processes", "Disks and I/O devices", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Page stealing",
+    "options": ["Is a sign of an efficient system?", "Is taking page frame from other working sets?", "Should be the tuning goal", "Is taking layer disk spaces for pages paged out?"],
+    "answer": "Is taking page frame from other working sets?"
+  },
+  {
+    "question": "Which of the following operating system do you choose to implement a client-server network?",
+    "options": ["MS DOS", "Windows", "Windows 98", "Windows 2000"],
+    "answer": "Windows 2000"
+  },
+  {
+    "question": "A co-processor",
+    "options": ["Is relatively easy to support in software", "Causes all processor to function equally", "Works with any application", "Is quite common modern computer"],
+    "answer": "Is relatively easy to support in software"
+  },
+  {
+    "question": "The operating type of system is the most common type of .................software",
+    "options": ["Communication", "Application", "System", "Word processing software"],
+    "answer": "System"
+  },
+  {
+    "question": "The memory resident portion of operating system is called the",
+    "options": ["Registry", "API", "CMOS", "Kernel"],
+    "answer": "Kernel"
+  },
+  {
+    "question": "Which of the following does not occur during the power-on-self-test (POST)?",
+    "options": ["The scandisk utility begins to run", "The video card and video memory are tested", "The BIOS identification process occurs", "Memory chip are checked to ensure that they are working properly"],
+    "answer": "The scandisk utility begins to run"
+  },
+  {
+    "question": "All of the following are TRUE regarding virtual memory EXCEPT.",
+    "options": ["Any amount of RAM can be allocated to virtual memory", "The setting for the amount of hard disk drive space can be manually change to allocate virtual memory", "This temporary storage is called the swap file or page file", "Virtual memory is the physical space on the hard drive system"],
+    "answer": "Any amount of RAM can be allocated to virtual memory"
+  },
+  {
+    "question": "The operating system allows the user to organize the computer's contents in a hierarchical structure of directories that include all of the following EXCEPT:",
+    "options": ["Files", "Folders", "Drivers", "System"],
+    "answer": "System"
+  },
+  {
+    "question": "Using windows explorer, a plus (+) sign in front of a folder indicates:",
+    "options": ["An open folder", "The folder that contains subfolder", "A text file", "A graphic file"],
+    "answer": "The folder that contains subfolder"
+  },
+  {
+    "question": "Which is not the function of the operating system?",
+    "options": ["Memory management", "Disk management", "Application management", "Virus protection"],
+    "answer": "Virus protection"
+  },
+  {
+    "question": "Usually, in MSDOS the primary hard disk drives has the drive letter.....",
+    "options": ["A", "B", "C", "D"],
+    "answer": "C"
+  },
+  {
+    "question": "Which operating system doesn't support networking between computers?",
+    "options": ["Windows 3.1", "Windows 95", "Windows 2000", "Windows NT"],
+    "answer": "Windows 3.1"
+  },
+  {
+    "question": "Which operating system doesn't support long file names?",
+    "options": ["OS/2", "Windows 95", "MS-DOS", "Windows NT"],
+    "answer": "MS-DOS"
+  },
+  {
+    "question": "What should be the extension to execute automatically when OS is started?",
+    "options": ["Command.com", "Any batch files", "Autoexec.bat", "Config.sys"],
+    "answer": "Autoexec.bat"
+  },
+  {
+    "question": "Essential files of MS-DOS are.....",
+    "options": ["Command.com", "IO.SYS", "MSDOS.SYS", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Operating system is:",
+    "options": ["A collection of software routines", "A collection of software routines", "A collection of hardware components", "All of the above"],
+    "answer": "A collection of software routines"
+  },
+  {
+    "question": "Which of the following is not an operating system?",
+    "options": ["CP/M", "UNIX", "Pascal", "MSDOS"],
+    "answer": "Pascal"
+  },
+  {
+    "question": "Which of the following doesn't support more than one program at a time?",
+    "options": ["DOS", "Linux", "Windows", "Unix"],
+    "answer": "DOS"
+  },
+  {
+    "question": "The core of operating system is...........",
+    "options": ["Unix", "Kernel", "Command.com", "None"],
+    "answer": "Kernel"
+  },
+  {
+    "question": "Which of the following is not an operating system?",
+    "options": ["DOS", "LINUX", "WINDOWS", "ORACLE"],
+    "answer": "ORACLE"
+  },
+  {
+    "question": "Which of the following are loaded in safe mode?",
+    "options": ["Keyboard driver", "Mouse driver", "VGA driver", "All of the above"],
+    "answer": "Keyboard driver"
+  },
+  {
+    "question": "What FAT stands for?",
+    "options": ["File Attributes Type", "File Allocation Table", "Format All Tabs Table", "File for All Tabs Setting"],
+    "answer": "File Allocation Table"
+  },
+  {
+    "question": ".... controls the way in which the computer system functions and provides a means by which users can interact with the computer.",
+    "options": ["The platform", "The operating system", "Application software", "The motherboard"],
+    "answer": "The operating system"
+  },
+  {
+    "question": "...... are specially designed computer chips that reside inside other devices, such as your car or your electronic thermostat.",
+    "options": ["Server", "Embedded computers", "Robotic computers", "Mainframes"],
+    "answer": "Embedded computers"
+  },
+  {
+    "question": "Linux is a (n)............. operating system.",
+    "options": ["Open source", "Microsoft", "Windows", "Mac"],
+    "answer": "Open source"
+  },
+  {
+    "question": "Operating system is like a",
+    "options": ["Government", "Police", "Parliament", "All of the above"],
+    "answer": "Government"
+  },
+  {
+    "question": "The virtual memory is",
+    "options": ["An extremely large main memory", "An extremely large secondary memory", "An illusion of extremely large main memory", "A type of memory used in super computer"],
+    "answer": "An illusion of extremely large main memory"
+  },
+  {
+    "question": "Which one of the following is not a layer of operating system?",
+    "options": ["Kernel", "Shell", "Application program", "Critical section"],
+    "answer": "Critical section"
+  },
+  {
+    "question": "Who is called a supervisor of computer activity",
+    "options": ["CPU", "OS", "Control unit", "Application program"],
+    "answer": "Control unit"
+  },
+  {
+    "question": "Which of the following file name extension suggests that the file is Backup copy of another file?",
+    "options": ["TXT", "COM", "BAS", "BAK"],
+    "answer": "BAK"
+  },
+  {
+    "question": "UNIX operating system is a(n)",
+    "options": ["Time sharing system", "Multi-user operating system", "Multi-tasking operating system", "All of the above"],
+    "answer": "All of the above"
+  },
+  {
+    "question": "Which file system DOS typically use?",
+    "options": ["FAT 16", "FAT 32", "NTFS", "WNFS"],
+    "answer": "FAT 16"
+  },
+  {
+    "question": "Which file system does windows 95 typically use?",
+    "options": ["FAT 16", "FAT 32", "NTFS", "LMFS"],
+    "answer": "FAT 32"
+  },
+  {
+    "question": "During the boot process, the....... Looks for the system files",
+    "options": ["CD", "BIOS", "CPU", "DVD"],
+    "answer": "BIOS"
+  },
+  {
+    "question": ".......... are list of commands that appear on the screen",
+    "options": ["GUIS", "Icons", "Menus", "Windows"],
+    "answer": "Menus"
+  },
+  {
+    "question": "When you quickly press and release the left mouse button twice you are",
+    "options": ["Primary-clicking", "Pointing", "Double clicking", "Secondary clicking"],
+    "answer": "Double clicking"
+  },
+  {
+    "question": "A ____ is a named location on a disk where files are stored.",
+    "options": ["Folder", "pod", "Version", "none of the above"],
+    "answer": "Folder"
+  },
+  {
+    "question": "The ____ allows you to choose where to go and is located below the Standards Buttons toolbar.",
+    "options": ["System menu", "Address bar", "Menu bar", "none of the above"],
+    "answer": "Address bar"
+  },
+   {
+    "question": "A ___ is a set of computer instructions that carry out a task on the computer.",
+    "options": ["Program", "database", "Memory files", "none of the above"],
+    "answer": "Program"
+  },
+  {
+    "question": "An Entire path name, consisting of several sub-directory names can contain up to",
+    "options": ["13 character", "36 character", "63-character", "53 character"],
+    "answer": "63-character"
+  },
+  {
+    "question": "A user-interface that is easy to use is considered to be ...",
+    "options": ["User-happy", "User-simple", "User-friendly", "None of the above"],
+    "answer": "User-friendly"
+  },
+  {
+    "question": "When you press and release the secondary mouse button you are ...",
+    "options": ["Right-clicking", "Left-clicking", "Either a. or b.", "Neither a. nor b."],
+    "answer": "Right-clicking"
+  },
+  {
+    "question": "Another term for hyperlink is ___.",
+    "options": ["Link", "Source", "Bar", "None of the above"],
+    "answer": "Link"
+  },
+  {
+    "question": "A ___ is a flash memory storage device that plugs into a USB port.",
+    "options": ["USB snap drive", "USB flash drive", "USB memory maker drive", "None of the above"],
+    "answer": "USB flash drive"
+  },
+  {
+    "question": "An operating system version designed for use with a Media Center PC is Microsoft Windows XP ___.",
+    "options": ["Home Edition", "Media Center Edition", "Tablet PC Edition", "None of the above"],
+    "answer": "Media Center Edition"
+  },
+  {
+    "question": "A graphical user interface displays ___.",
+    "options": ["Graphics", "Text", "Both (a) and (b)", "Neither (a) nor (b)."],
+    "answer": "Both (a) and (b)"
+  },
+  {
+    "question": "When you quickly press and release the left mouse button twice, you are ___.",
+    "options": ["Primary-clicking", "Double-clicking", "Pointing", "None of the above"],
+    "answer": "Double-clicking"
+  },
+  {
+    "question": "Underlined text, such as text and folder names is referred to as a ___.",
+    "options": ["Hyperlink", "Menu", "Source drive", "None of the above"],
+    "answer": "Hyperlink"
+  },
+  {
+    "question": "The ___ program compresses larger files into a smaller file.",
+    "options": ["WinZip", "WinShrink", "WinStyle", "None of the above"],
+    "answer": "WinZip"
+  },
+  {
+    "question": "An operating system version designed for use with a tablet PC is Microsoft Windows XP ___.",
+    "options": ["Home Edition", "Media Center Edition", "Tablet PC Edition", "None of the above"],
+    "answer": "Tablet PC Edition"
+  }
+]
